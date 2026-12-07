@@ -1,0 +1,9 @@
+.env
+vendor/
+generated/
+var/
+pub/static/
+pub/media/
+node_modules/
+.idea/
+.vscode/
