@@ -1,0 +1,8 @@
+
+Magento Project
+Application: Magento 2
+Magento Base Image: mappia/magento2:20260928-fpm-alpine2.4.8
+Web Server: Nginx 1.28 Alpine
+Database: MySQL 8.4
+Search Engine: OpenSearch 3.1.0
+Docker CI/CD: Enabled
