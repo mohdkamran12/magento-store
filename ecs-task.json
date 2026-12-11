@@ -1,6 +1,6 @@
 
 {
-  "family": "YOUR_TASK_DEFINITION_FAMILY",
+  "family": "kami-task-definition",
   "networkMode": "awsvpc",
   "requiresCompatibilities": [
     "FARGATE"
@@ -12,7 +12,7 @@
   "containerDefinitions": [
     {
       "name": "My-app-container",
-      "image": "arn:aws:ecr:ap-southeast-2:244695747982:repository/my-app",
+      "image": "arn:aws:ecr:ap-southeast-2:244695747982:repository/my-app:latest",
       "essential": true,
       "portMappings": [
         {
