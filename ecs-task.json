@@ -1,0 +1,25 @@
+
+{
+  "family": "YOUR_TASK_DEFINITION_FAMILY",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": [
+    "FARGATE"
+  ],
+  "cpu": "YOUR_EXISTING_CPU",
+  "memory": "YOUR_EXISTING_MEMORY",
+  "executionRoleArn": "arn:aws:iam::244695747982:role/ecsTaskExecutionRole",
+  "taskRoleArn": "arn:aws:iam::244695747982:role/My-ECS-Task-Role",
+  "containerDefinitions": [
+    {
+      "name": "My-app-container",
+      "image": "arn:aws:ecr:ap-southeast-2:244695747982:repository/my-app",
+      "essential": true,
+      "portMappings": [
+        {
+          "containerPort": 80,
+          "protocol": "tcp"
+        }
+      ]
+    }
+  ]
+}
