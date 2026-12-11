@@ -5,8 +5,8 @@
   "requiresCompatibilities": [
     "FARGATE"
   ],
-  "cpu": "YOUR_EXISTING_CPU",
-  "memory": "YOUR_EXISTING_MEMORY",
+  "cpu": "512",
+  "memory": "2048",
   "executionRoleArn": "arn:aws:iam::244695747982:role/ecsTaskExecutionRole",
   "taskRoleArn": "arn:aws:iam::244695747982:role/My-ECS-Task-Role",
   "containerDefinitions": [
